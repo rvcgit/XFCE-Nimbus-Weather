@@ -55,8 +55,8 @@ xfce4-genmon-plugin
 ## Conclusion 
 Finally i wish to conclude that with a python engine running irrespective of the desktop or window manager environment, the output becomes versatile to be used to pipe or display weather data as listed below [tested in linux, bsd, illumos]
 This script can be used to pipe into a dzenbar, display as a conky, jwm bar [ via editing jwmrc/swallow ], gnome-panel via gnome shell extensions, xfce4-panel. T
-here is the link for gnome-shell-extension `https://github.com/rvcgit/NimbusClimate-Gnome`
-and its use as a rainmeter skin which can be found at `https://github.com/rvcgit/NimbusCore-Weather`
+here is the link for gnome-shell-extension [NimbusClimate-Gnome](https://github.com/rvcgit/NimbusClimate-Gnome)
+and its use as a rainmeter skin which can be found at [NimbusCore-Weather](https://github.com/rvcgit/NimbusCore-Weather)
 
 ## Screenshots
 
