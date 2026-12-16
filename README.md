@@ -61,7 +61,7 @@ and its use as a rainmeter skin which can be found at `https://github.com/rvcgit
 ## Screenshots
 
 ### Nimbus Climate – Linux host and OmniTribblix guest
-![Nimbus Climate running on OmniTribblix XFCE](screenshots/XFCE4_panels_on_Linux_Host_and_Tribblix_guest.png)
+![Nimbus Climate on Manjaro and OmniTribblix](screenshots/XFCE4_panels_on_Linux_Host_and_Tribblix_guest.png)
 
 Nimbus Climate running on the Linux host desktop and
 inside an OmniTribblix XFCE 4.18 virtual machine using QEMU/KVM.
